@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Input images (put your images in ~/auto_annotate/input_images instead)
+images/
+
+# Generated output
+output/
+
+# Large model binaries — distribute separately
+*.engine
+model/*.onnx
+model/*.txt
